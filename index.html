@@ -3,232 +3,329 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>이지연 | 백엔드 엔지니어 포트폴리오</title>
+  <title>백엔드 엔지니어 이지연 포트폴리오</title>
   <meta name="description" content="레거시를 멈추지 않고 안전하게 바꾸는 백엔드 엔지니어 이지연의 포트폴리오. PHP 7.2 → 8.5 무중단 업그레이드 사례.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
   <a class="skip" href="#main">본문 바로가기</a>
 
-  <header class="nav">
-    <nav aria-label="주요 메뉴">
-      <ul>
-        <li><a href="#about">소개</a></li>
-        <li><a href="#skills">기술 스택</a></li>
-        <li><a href="#career">경력</a></li>
-        <li><a href="#projects">프로젝트</a></li>
-        <li><a href="#education">교육</a></li>
-        <li><a href="#contact">연락처</a></li>
-      </ul>
-    </nav>
-  </header>
+  <nav class="topnav" aria-label="주요 메뉴">
+    <ul>
+      <li><a href="#about">소개</a></li>
+      <li><a href="#skills">기술 스택</a></li>
+      <li><a href="#career">경력</a></li>
+      <li><a href="#php-upgrade">PHP 업그레이드</a></li>
+      <li><a href="#s3">S3 전환</a></li>
+      <li><a href="#short">짧은 사례</a></li>
+      <li><a href="#education">교육</a></li>
+      <li><a href="#contact">연락처</a></li>
+    </ul>
+  </nav>
 
   <main id="main">
 
-    <!-- 소개 -->
-    <section id="about" class="hero">
-      <p class="role">백엔드 엔지니어 · 경력 2년 11개월</p>
-      <h1>레거시를 멈추지 않고 안전하게 바꾸고,<br>바꾼 방법을 도구로 남깁니다.</h1>
-      <p class="lead">서비스를 세우지 않은 채 PHP 버전을 올리고, 파일 저장소를 옮기고, 보안 구멍을 막았습니다. 수작업은 도구로 바꿔 팀이 다시 쓸 수 있게 합니다.</p>
-      <ul class="keywords" aria-label="핵심 키워드">
-        <li>무중단 전환</li>
-        <li>레거시 개선</li>
-        <li>자동화 도구</li>
-      </ul>
-      <div class="links">
-        <a class="btn" href="#php-upgrade">대표 사례 보기</a>
-        <a class="btn ghost" href="https://github.com/Jeonni">GitHub</a>
-        <a class="btn ghost" href="https://jeonni.tistory.com">블로그</a>
-      </div>
-    </section>
-
-    <!-- 기술 스택 -->
-    <section id="skills">
-      <h2>기술 스택</h2>
-      <div class="grid">
-        <div class="card"><h3>언어</h3><ul><li>PHP</li><li>Java</li></ul></div>
-        <div class="card"><h3>프레임워크</h3><ul><li>Spring Boot</li><li>JPA</li></ul></div>
-        <div class="card"><h3>데이터베이스</h3><ul><li>MySQL</li><li>쿼리 최적화</li><li>인덱스 설계</li></ul></div>
-        <div class="card"><h3>인프라</h3><ul><li>AWS (EC2, RDS, S3, API Gateway)</li><li>Nginx</li><li>Docker</li></ul></div>
-        <div class="card"><h3>기타</h3><ul><li>REST API 설계</li><li>Cron 배치 처리</li><li>WebSocket</li><li>Loki / Grafana</li><li>Google Tag Manager</li></ul></div>
-      </div>
-    </section>
-
-    <!-- 경력 -->
-    <section id="career">
-      <h2>경력</h2>
-      <p class="lead">교육·이커머스 기업 · 백엔드 엔지니어 · 2024.01 ~ 현재</p>
-      <ol class="tl">
-        <li><span class="date">2026.10</span><strong>PHP 7.2 → 8.5 업그레이드, 웹서버 전환</strong><br>자동 변환 도구와 전수조사 스캐너를 직접 만들었습니다. <a href="#php-upgrade">자세히 보기</a></li>
-        <li><span class="date">2026.05 ~ 2026.07</span><strong>파일 업로드를 AWS S3로 전환</strong><br>서버 직접 업로드(FTP)를 S3 저장소로 옮겼습니다. <a href="#s3">자세히 보기</a></li>
-        <li><span class="date">2026.01 ~ 2026.02</span><strong>선생님 질문 서비스 리뉴얼</strong><br>조회 기준을 통일하고 모바일 서비스를 새로 만들었습니다.</li>
-        <li><span class="date">2025.11 ~ 2026.02</span><strong>신규 서비스를 기존 플랫폼에 편입, 상품 관리 통합</strong><br>관리자 메뉴, 공통 REST API, 데이터 이전, 쿼리·인덱스 개선을 맡았습니다.</li>
-        <li><span class="date">2025.11</span><strong>포인트 보안 취약점 개선</strong><br>모의해킹 지적 항목을 조치하고 재점검을 통과했습니다.</li>
-        <li><span class="date">2025.06 ~ 2025.07</span><strong>판매가 예약 자동화</strong><br>담당자가 직접 가격을 바꾸던 작업을 Cron 예약으로 없앴습니다.</li>
-      </ol>
-    </section>
-
-    <!-- 프로젝트 -->
-    <section id="projects">
-      <h2>프로젝트 상세</h2>
-
-      <!-- 메인: PHP 업그레이드 -->
-      <article class="project main" id="php-upgrade">
-        <span class="tag">대표 사례</span>
-        <h3>PHP 7.2 → 8.5 무중단 업그레이드</h3>
-        <p>2026.10 · 학습 콘텐츠 관리 시스템(CMS) 외 1개 서비스 · 웹서버도 함께 전환</p>
-
-        <div class="psr">
+    <!-- 1. 타이틀 / 소개 -->
+    <section class="slide-container" id="about" aria-labelledby="about-title">
+      <div class="content-area">
+        <div class="title-grid">
           <div>
-            <h4>문제</h4>
+            <p class="eyebrow">BACKEND ENGINEER PORTFOLIO</p>
+            <h1 class="name" id="about-title">이지연</h1>
+            <p class="tagline">레거시를 멈추지 않고 안전하게 바꾸고,<br>바꾼 방법을 도구로 남깁니다.</p>
+            <p class="intro">백엔드 경력 2년 11개월. 서비스를 세우지 않은 채 PHP 버전을 올리고, 파일 저장소를 옮기고, 보안 구멍을 막았습니다. 수작업은 도구로 바꿔 팀이 다시 쓸 수 있게 합니다.</p>
+          </div>
+          <div class="profile-box">
+            <div class="photo-frame">
+              <img src="img/profile.jpg" width="280" height="280" alt="이지연 프로필 사진">
+            </div>
+            <ul class="contact-list">
+              <li><span class="label">Email</span>jeonniu0@gmail.com</li>
+              <li><a href="https://github.com/Jeonni">GitHub 방문하기</a></li>
+              <li><a href="https://jeonni.tistory.com">블로그 방문하기</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. 핵심 역량 -->
+    <section class="slide-container" id="focus" aria-labelledby="focus-title">
+      <div class="slide-header"><h2 class="slide-title" id="focus-title">Core Focus</h2><span class="slide-category">Value</span></div>
+      <div class="content-area">
+        <div class="stack-gap">
+          <div class="metric-grid">
+            <div class="hero-metric-box"><div class="num">Zero</div><div class="label">무중단 전환</div><div class="desc">서비스를 세우지 않고 PHP 버전과 웹서버, 파일 저장소를 바꿨습니다.</div></div>
+            <div class="hero-metric-box"><div class="num">Tool</div><div class="label">자동화 도구</div><div class="desc">토크나이저 기반 변환 도구와 전수조사 스캐너를 직접 만들었습니다.</div></div>
+            <div class="hero-metric-box"><div class="num">Safe</div><div class="label">보안 개선</div><div class="desc">모의해킹 지적 항목을 서버 검증으로 바꿔 재점검을 통과했습니다.</div></div>
+            <div class="hero-metric-box"><div class="num">Auto</div><div class="label">운영 자동화</div><div class="desc">수작업 가격 변경을 Cron 예약으로 없앴습니다.</div></div>
+          </div>
+          <div class="impact-grid">
+            <div class="impact-card"><h3>안정성 중심 구현</h3><p>기능을 새로 붙이기 전에, 기존 사용자의 흐름이 깨지지 않도록 영향 범위를 먼저 좁히고 되돌릴 길을 만들어 둡니다.</p></div>
+            <div class="impact-card"><h3>기획·운영과의 조율</h3><p>정책이 부딪히는 부분은 기획팀과 협의해 기준을 정하고, 배포 전에 기존 정책과 충돌하는지 분석합니다.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 기술 스택 -->
+    <section class="slide-container" id="skills" aria-labelledby="skills-title">
+      <div class="slide-header"><h2 class="slide-title" id="skills-title">기술 스택</h2><span class="slide-category">Tech Stack</span></div>
+      <div class="content-area">
+        <div class="wwdc-grid-3">
+          <div class="pro-card">
+            <h3>언어 &amp; 프레임워크</h3>
             <ul>
+              <li>PHP (7.2 → 8.5 업그레이드 경험)</li>
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>JPA</li>
+            </ul>
+          </div>
+          <div class="pro-card">
+            <h3>데이터 &amp; API</h3>
+            <ul>
+              <li>MySQL</li>
+              <li>쿼리 분석과 최적화</li>
+              <li>인덱스 설계</li>
+              <li>REST API 설계</li>
+              <li>WebSocket</li>
+            </ul>
+          </div>
+          <div class="pro-card">
+            <h3>인프라 &amp; 운영</h3>
+            <ul>
+              <li>AWS (EC2, RDS, S3, API Gateway)</li>B
+              <li>Nginx, Docker</li>
+              <li>Cron 배치 처리</li>
+              <li>Loki / Grafana 로그 분석</li>
+              <li>Google Tag Manager</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. 경력 -->
+    <section class="slide-container" id="career" aria-labelledby="career-title">
+      <div class="slide-header"><h2 class="slide-title" id="career-title">경력: 교육·이커머스 기업 백엔드 엔지니어 (2024.01 ~ 현재)</h2><span class="slide-category">Career</span></div>
+      <div class="content-area">
+        <div class="impact-grid">
+          <div class="impact-card"><span class="date">2026.10</span><h3>PHP 7.2 → 8.5 업그레이드, 웹서버 전환</h3><p>자동 변환 도구와 전수조사 스캐너를 직접 만들었습니다. <a href="#php-upgrade"><u>자세히 보기</u></a></p></div>
+          <div class="impact-card"><span class="date">2026.05 ~ 2026.07</span><h3>파일 업로드를 AWS S3로 전환</h3><p>서버 직접 업로드(FTP)를 S3 저장소로 옮겼습니다. <a href="#s3"><u>자세히 보기</u></a></p></div>
+          <div class="impact-card"><span class="date">2026.01 ~ 2026.02</span><h3>선생님 질문 서비스 리뉴얼</h3><p>조회 기준을 통일하고 모바일 서비스를 새로 만들었습니다.</p></div>
+          <div class="impact-card"><span class="date">2025.11 ~ 2026.02</span><h3>신규 서비스 편입, 상품 관리 통합</h3><p>관리자 메뉴, 공통 REST API, 데이터 이전, 쿼리·인덱스 개선을 맡았습니다.</p></div>
+          <div class="impact-card"><span class="date">2025.11</span><h3>포인트 보안 취약점 개선</h3><p>모의해킹 지적 항목을 조치하고 재점검을 통과했습니다.</p></div>
+          <div class="impact-card"><span class="date">2025.06 ~ 2025.07</span><h3>판매가 예약 자동화</h3><p>담당자가 직접 가격을 바꾸던 작업을 Cron 예약으로 없앴습니다.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 챕터 1: PHP 업그레이드 -->
+    <section class="slide-container chapter" id="php-upgrade" aria-labelledby="ch1-title">
+      <div class="content-area">
+        <p class="num-label">CHAPTER 01 · 대표 사례</p>
+        <h2 id="ch1-title">PHP 7.2 → 8.5 무중단 업그레이드</h2>
+        <p class="sub">2026.10 · 학습 콘텐츠 관리 시스템(CMS) 외 1개 서비스<br>웹서버 전환과 업로드 용량 초과 문제 해결까지</p>
+      </div>
+    </section>
+
+    <section class="slide-container" id="php-wchi" aria-labelledby="php-wchi-title">
+      <div class="slide-header"><h2 class="slide-title" id="php-wchi-title">PHP 7.2 → 8.5: 문제에서 결과까지</h2><span class="slide-category">PHP Upgrade</span></div>
+      <div class="content-area">
+        <div class="whc-pipeline">
+          <div class="whc-card what"><span class="whc-tag t-what">문제 · What</span>
+            <ul class="whc-list">
               <li>보안 지원이 끝난 PHP 7.2를 쓰고 있었습니다.</li>
               <li>PHP 8은 타입·오류 규칙이 엄격해, 그대로 올리면 기존 기능이 깨집니다.</li>
               <li>파일 326개를 손으로 고치기엔 위험하고 느립니다.</li>
             </ul>
           </div>
-          <div>
-            <h4>해결</h4>
-            <ul>
+          <div class="whc-card how"><span class="whc-tag t-how">해결 · How</span>
+            <ul class="whc-list">
               <li>토크나이저 기반 자동 변환 도구를 만들었습니다.</li>
               <li>비호환 코드를 찾는 전수조사 스캐너를 만들었습니다.</li>
-              <li>PHP 7.2의 실제 동작을 재현하도록 고쳤습니다.</li>
-              <li>도메인 단위로 나눠 전환해 언제든 되돌릴 수 있게 했습니다.</li>
+              <li>PHP 7.2의 실제 동작을 그대로 재현하도록 고쳤습니다.</li>
             </ul>
           </div>
-          <div>
-            <h4>결과</h4>
-            <ul>
+          <div class="whc-card consider"><span class="whc-tag t-consider">고려 · Consider</span>
+            <ul class="whc-list">
+              <li>도메인 단위로 나눠 전환해 언제든 되돌릴 수 있게 했습니다.</li>
+              <li>같은 작업을 두 번째 서비스(법률 아카데미 관리자)에도 적용했습니다.</li>
+            </ul>
+          </div>
+          <div class="whc-card impact"><span class="whc-tag t-impact">결과 · Impact</span>
+            <ul class="whc-list">
               <li>326개 파일의 비호환 코드를 정리했습니다.</li>
               <li>무중단 배포를 마쳤습니다.</li>
-              <li>업로드 용량 초과 시 데이터가 사라지던 문제를 해결했습니다.</li>
               <li>웹서버를 Apache + mod_php에서 Nginx + PHP-FPM으로 옮겼습니다.</li>
+              <li>업로드 용량 초과 시 데이터가 사라지던 문제를 해결했습니다.</li>
             </ul>
           </div>
         </div>
+      </div>
+    </section>
 
-        <h3>전체 흐름</h3>
+    <section class="slide-container" id="php-flow" aria-labelledby="php-flow-title">
+      <div class="slide-header"><h2 class="slide-title" id="php-flow-title">전체 흐름: 찾고, 고치고, 확인하고, 옮깁니다</h2><span class="slide-category">Flow</span></div>
+      <div class="content-area">
         <ol class="flow" aria-label="PHP 업그레이드 전체 흐름">
-          <li><b>1. 전수조사</b> · 스캐너로 비호환 코드를 모두 찾습니다.</li>
-          <li><b>2. 자동 변환</b> · 토크나이저 도구로 기계적으로 고칠 수 있는 곳을 바꿉니다.</li>
-          <li><b>3. 수동 수정</b> · 판단이 필요한 곳은 7.2와 같은 동작이 되도록 직접 고칩니다.</li>
-          <li><b>4. 재조사</b> · 스캐너를 다시 돌려 남은 항목이 0인지 확인합니다.</li>
-          <li><b>5. 도메인 단위 전환</b> · 도메인을 하나씩 Nginx + PHP-FPM 8.5로 옮깁니다.</li>
-          <li><b>6. 문제 시 롤백</b> · 이전 서버로 즉시 되돌릴 수 있습니다.</li>
+          <li><h3>전수조사</h3><p>스캐너로 비호환 코드를 모두 찾습니다.</p></li>
+          <li><h3>자동 변환</h3><p>토크나이저 도구로 기계적으로 고칠 수 있는 곳을 바꿉니다.</p></li>
+          <li><h3>수동 수정</h3><p>판단이 필요한 곳은 7.2와 같은 동작이 되도록 직접 고칩니다.</p></li>
+          <li><h3>재조사</h3><p>스캐너를 다시 돌려 남은 항목이 0인지 확인합니다.</p></li>
+          <li><h3>도메인 단위 전환</h3><p>도메인을 하나씩 Nginx + PHP-FPM 8.5로 옮깁니다.</p></li>
+          <li><h3>문제 시 롤백</h3><p>이전 서버로 즉시 되돌릴 수 있습니다.</p></li>
         </ol>
-
-        <h3>수치</h3>
-        <table>
-          <caption class="skip">PHP 업그레이드 수치</caption>
-          <thead><tr><th>항목</th><th>값</th></tr></thead>
-          <tbody>
-            <tr><td>정리한 파일</td><td>326개</td></tr>
-            <tr><td>자동 변환</td><td><span class="todo">[확인 필요]</span> 건</td></tr>
-            <tr><td>수동 수정</td><td><span class="todo">[확인 필요]</span> 건</td></tr>
-            <tr><td>업로드 용량 초과 로그 (이전 월)</td><td><span class="todo">[확인 필요]</span> 건</td></tr>
-            <tr><td>업로드 용량 초과 로그 (이후 월)</td><td><span class="todo">[확인 필요]</span> 건</td></tr>
-          </tbody>
-        </table>
-
-        <h3>대표 비호환 사례</h3>
-        <p>PHP 8의 엄격해진 타입·오류 규칙에 맞추되, 7.2에서 나오던 결과는 그대로 유지했습니다.</p>
-        <div class="ba">
-          <div><h4>변경 전 (PHP 7.2)</h4><pre><code>// [확인 필요] 실제 코드 예시</code></pre></div>
-          <div><h4>변경 후 (PHP 8.5)</h4><pre><code>// [확인 필요] 실제 코드 예시</code></pre></div>
-        </div>
-
-        <h3>업로드 용량 초과 문제</h3>
-        <table>
-          <thead><tr><th>문제</th><th>해결</th><th>결과</th></tr></thead>
-          <tbody>
-            <tr>
-              <td>용량을 넘기면 요청 데이터가 사라졌습니다.</td>
-              <td>전송 전에 용량을 검사해 막았습니다. Loki/Grafana로 로그를 모아 건수를 봤습니다.</td>
-              <td>이전 월 <span class="todo">[확인 필요]</span>건 → 이후 월 <span class="todo">[확인 필요]</span>건</td>
-            </tr>
-          </tbody>
-        </table>
-      </article>
-
-      <!-- 프로젝트 2: S3 -->
-      <article class="project" id="s3">
-        <h3>파일 업로드 방식을 AWS S3로 전환</h3>
-        <p>2026.05 ~ 2026.07 · 학습 콘텐츠 관리 시스템(CMS)</p>
-        <div class="psr">
-          <div>
-            <h4>문제</h4>
-            <ul>
-              <li>FTP로 서버에 직접 파일을 올렸습니다.</li>
-              <li>접근 키 관리와 서버 용량이 부담이었습니다.</li>
-            </ul>
-          </div>
-          <div>
-            <h4>해결</h4>
-            <ul>
-              <li>용도별로 S3 버킷을 나눴습니다.</li>
-              <li>IAM Role로 업로드 권한을 주어 접근 키를 코드에서 없앴습니다.</li>
-              <li>기존 저장 패턴과 CDN을 유지해 코드·DB 변경을 줄였습니다.</li>
-              <li>확장자별 Content-Type을 지정해 다운로드·뷰어 오류를 막았습니다.</li>
-            </ul>
-          </div>
-          <div>
-            <h4>결과</h4>
-            <ul>
-              <li>모든 호출부의 영향을 분석했습니다.</li>
-              <li>안정화 작업 후 무중단으로 전환했습니다.</li>
-            </ul>
-          </div>
-        </div>
-      </article>
-
-      <h3>짧은 사례</h3>
-      <div class="short">
-        <h4>포인트 보안 취약점 개선 · 2025.11</h4>
-        <p>모의해킹에서 지적받았습니다. 클라이언트 검증에 기대던 구조를 서버 검증으로 바꾸고, 트랜잭션 처리와 로그 기반 이상 탐지를 만들었습니다. 재점검을 통과했습니다.</p>
-      </div>
-      <div class="short">
-        <h4>판매가 예약 자동화 · 2025.06 ~ 2025.07</h4>
-        <p>담당자가 정해진 시각에 직접 가격을 바꿨습니다. Cron 예약으로 자동 반영하게 만들었습니다. 배포 전에 기존 프로모션 정책과 충돌하는지 분석했습니다.</p>
-      </div>
-      <div class="short">
-        <h4>신규 서비스 편입과 상품 관리 통합 · 2025.11 ~ 2026.02</h4>
-        <p>따로 운영하던 서비스를 기존 플랫폼에 합쳤습니다. 관리자 상품 체계를 같게 맞추고, 정책이 부딪히는 부분은 기획팀과 협의해 기준을 정했습니다. 공통 로직은 REST API로 만들어 API Gateway에 배포했습니다. 쿼리 분석과 인덱스 개선으로 주요 페이지 로딩을 빠르게 했습니다.</p>
-      </div>
-      <div class="short">
-        <h4>선생님 질문 서비스 리뉴얼 · 2026.01 ~ 2026.02</h4>
-        <p>진입 경로마다 다르던 조회 기준을 하나로 통일했습니다. 파일 검증을 등록 시점으로 앞당겨 잘못된 파일 저장을 막았습니다. PC 전용이던 서비스를 모바일로 새로 만들었습니다.</p>
+        <p class="flow-note">한 번에 전부 바꾸지 않고, 도메인 하나씩 옮기며 확인합니다.</p>
       </div>
     </section>
 
-    <!-- 교육 -->
-    <section id="education">
-      <h2>교육 · 학력</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>코드스테이츠 백엔드 부트캠프</h3>
-          <p>2023.04 ~ 2023.10 · 수료<br>총 960시간, Java / Spring Boot</p>
-        </div>
-        <div class="card">
-          <h3>실시간 중고 경매 플랫폼 · 우수상</h3>
-          <p>2023.08 ~ 2023.09 · 팀 프로젝트<br>Spring Boot, JPA, MySQL, AWS(EC2, RDS, S3). WebSocket으로 실시간 입찰을 처리하고, 동시 입찰에서도 데이터가 맞도록 구현했습니다.</p>
-        </div>
-        <div class="card">
-          <h3>순천향대학교</h3>
-          <p>컴퓨터소프트웨어공학과 · 학사<br>2019.02 ~ 2023.02 졸업</p>
+    <section class="slide-container" id="php-case" aria-labelledby="php-case-title">
+      <div class="slide-header"><h2 class="slide-title" id="php-case-title">대표 비호환 사례: 따옴표 없는 배열 키</h2><span class="slide-category">Code</span></div>
+      <div class="content-area">
+        <div class="stack-gap">
+          <div class="whc-pipeline">
+            <div class="whc-card what"><span class="whc-tag t-what">문제 · What</span><p class="whc-text">PHP 7.2는 경고만 내고 문자열로 처리했습니다. PHP 8은 오류를 내고 페이지가 멈춥니다.</p></div>
+            <div class="whc-card how"><span class="whc-tag t-how">해결 · How</span><p class="whc-text">코드에 HTML과 JavaScript가 섞여 있어, 정규식 대신 토크나이저로 PHP 영역의 배열 키만 골라 바꿨습니다. 결과는 7.2와 같습니다.</p></div>
+          </div>
+          <div class="ba">
+            <div class="before"><h3>변경 전 (PHP 7.2)</h3><pre><code>$params[sc_sdate] = $util-&gt;getParam("sc_sdate", date("Y-m-d"));</code></pre></div>
+            <div class="after"><h3>변경 후 (PHP 8.5)</h3><pre><code>$params['sc_sdate'] = $util-&gt;getParam("sc_sdate", date("Y-m-d"));</code></pre></div>
+          </div>
         </div>
       </div>
     </section>
+
+    <section class="slide-container" id="php-numbers" aria-labelledby="php-numbers-title">
+      <div class="slide-header"><h2 class="slide-title" id="php-numbers-title">수치와 업로드 용량 초과 문제</h2><span class="slide-category">Numbers</span></div>
+      <div class="content-area">
+        <div class="stack-gap">
+          <div class="image-mockup-zone">
+            <h3>PHP 업그레이드 수치</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th scope="col">항목</th><th scope="col">값</th></tr></thead>
+                <tbody>
+                  <tr><td>정리한 파일</td><td>326개 (첫 서비스) · 961개 (두 번째 서비스)</td></tr>
+                  <tr><td>자동 변환</td><td><span class="todo">[확인 필요]</span> 건</td></tr>
+                  <tr><td>수동 수정</td><td><span class="todo">[확인 필요]</span> 건</td></tr>
+                  <tr><td>업로드 용량 초과 로그 (이전 월)</td><td><span class="todo">[확인 필요]</span> 건</td></tr>
+                  <tr><td>업로드 용량 초과 로그 (이후 월)</td><td><span class="todo">[확인 필요]</span> 건</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="whc-pipeline">
+            <div class="whc-card what"><span class="whc-tag t-what">문제 · What</span><p class="whc-text">첨부 파일 합계가 서버 한도를 넘으면 요청 데이터가 통째로 사라졌습니다.</p></div>
+            <div class="whc-card how"><span class="whc-tag t-how">해결 · How</span><p class="whc-text">전송 전에 용량을 검사해 막았습니다. Loki/Grafana로 로그를 모아 건수를 봤습니다.</p></div>
+            <div class="whc-card impact"><span class="whc-tag t-impact">결과 · Impact</span><p class="whc-text">이전 월 <span class="todo">[확인 필요]</span>건 → 이후 월 <span class="todo">[확인 필요]</span>건</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide-container" id="php-second" aria-labelledby="php-second-title">
+      <div class="slide-header"><h2 class="slide-title" id="php-second-title">두 번째 서비스에서 한 일</h2><span class="slide-category">Second Service</span></div>
+      <div class="content-area">
+        <div class="impact-grid">
+          <div class="impact-card"><h3>규모</h3><p>PHP 8 관련 커밋 14개, 고유 파일 961개를 수정했습니다 (2026.11 ~ 12).</p></div>
+          <div class="impact-card"><h3>타입 오류(TypeError) 수정</h3><p>빈 값 산술, 배열 아닌 값 정렬, 필수 인자 누락을 고쳤습니다. 7.2 결과는 유지했습니다.</p></div>
+          <div class="impact-card"><h3>결제 모듈 교체</h3><p>결제 모듈을 PHP 8 지원 버전으로 교체했습니다.</p></div>
+          <div class="impact-card"><h3>안전한 확인</h3><p>테스트 도메인에서 먼저 확인한 뒤, 임시 설정은 되돌렸습니다. S3가 아직 없는 환경에서는 이미지 업로드가 조용히 실패하지 않도록 알럿으로 막았습니다.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 챕터 2: S3 -->
+    <section class="slide-container chapter" id="s3" aria-labelledby="ch2-title">
+      <div class="content-area">
+        <p class="num-label">CHAPTER 02</p>
+        <h2 id="ch2-title">파일 업로드를 AWS S3로 전환</h2>
+        <p class="sub">2026.05 ~ 2026.07 · 학습 콘텐츠 관리 시스템(CMS)</p>
+      </div>
+    </section>
+
+    <section class="slide-container" id="s3-detail" aria-labelledby="s3-title">
+      <div class="slide-header"><h2 class="slide-title" id="s3-title">FTP 직접 업로드에서 S3 저장소로</h2><span class="slide-category">AWS S3</span></div>
+      <div class="content-area">
+        <div class="whc-pipeline">
+          <div class="whc-card what"><span class="whc-tag t-what">문제 · What</span>
+            <ul class="whc-list"><li>FTP로 서버에 직접 파일을 올렸습니다.</li><li>접근 키 관리와 서버 용량이 부담이었습니다.</li></ul>
+          </div>
+          <div class="whc-card how"><span class="whc-tag t-how">해결 · How</span>
+            <ul class="whc-list"><li>용도별로 S3 버킷을 나눴습니다.</li><li>IAM Role로 업로드 권한을 주어 접근 키를 코드에서 없앴습니다.</li></ul>
+          </div>
+          <div class="whc-card consider"><span class="whc-tag t-consider">고려 · Consider</span>
+            <ul class="whc-list"><li>기존 저장 패턴과 CDN을 유지해 코드·DB 변경을 줄였습니다.</li><li>확장자별 Content-Type을 지정해 다운로드·뷰어 오류를 막았습니다.</li></ul>
+          </div>
+          <div class="whc-card impact"><span class="whc-tag t-impact">결과 · Impact</span>
+            <ul class="whc-list"><li>모든 호출부의 영향을 분석했습니다.</li><li>안정화 작업 후 무중단으로 전환했습니다.</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 챕터 3: 짧은 사례 -->
+    <section class="slide-container chapter" id="short" aria-labelledby="ch3-title">
+      <div class="content-area">
+        <p class="num-label">CHAPTER 03</p>
+        <h2 id="ch3-title">짧은 사례</h2>
+        <p class="sub">보안, 자동화, 서비스 통합, 리뉴얼</p>
+      </div>
+    </section>
+
+    <section class="slide-container" id="short-cases" aria-labelledby="short-title">
+      <div class="slide-header"><h2 class="slide-title" id="short-title">4가지 개선 사례</h2><span class="slide-category">Cases</span></div>
+      <div class="content-area">
+        <div class="impact-grid">
+          <div class="impact-card"><span class="date">2025.11</span><h3>포인트 보안 취약점 개선</h3><p>모의해킹에서 지적받았습니다. 클라이언트 검증에 기대던 구조를 서버 검증으로 바꾸고, 트랜잭션 처리와 로그 기반 이상 탐지를 만들었습니다. 재점검을 통과했습니다.</p></div>
+          <div class="impact-card"><span class="date">2025.06 ~ 2025.07</span><h3>판매가 예약 자동화</h3><p>담당자가 정해진 시각에 직접 가격을 바꿨습니다. Cron 예약으로 자동 반영하게 만들었습니다. 배포 전에 기존 프로모션 정책과 충돌하는지 분석했습니다.</p></div>
+          <div class="impact-card"><span class="date">2025.11 ~ 2026.02</span><h3>신규 서비스 편입과 상품 관리 통합</h3><p>따로 운영하던 서비스를 기존 플랫폼에 합쳤습니다. 정책이 부딪히는 부분은 기획팀과 협의해 기준을 정했습니다. 공통 로직은 REST API로 만들어 API Gateway에 배포했고, 쿼리 분석과 인덱스 개선으로 주요 페이지 로딩을 빠르게 했습니다.</p></div>
+          <div class="impact-card"><span class="date">2026.01 ~ 2026.02</span><h3>선생님 질문 서비스 리뉴얼</h3><p>진입 경로마다 다르던 조회 기준을 하나로 통일했습니다. 파일 검증을 등록 시점으로 앞당겨 잘못된 파일 저장을 막았습니다. PC 전용이던 서비스를 모바일로 새로 만들었습니다.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 챕터 4: 교육 -->
+    <section class="slide-container" id="education" aria-labelledby="edu-title">
+      <div class="slide-header"><h2 class="slide-title" id="edu-title">교육 · 학력</h2><span class="slide-category">Education</span></div>
+      <div class="content-area">
+        <div class="wwdc-grid-3">
+          <div class="pro-card">
+            <h3>코드스테이츠 백엔드 부트캠프</h3>
+            <p>2023.04 ~ 2023.10 · 수료<br>총 960시간, Java / Spring Boot</p>
+          </div>
+          <div class="pro-card">
+            <h3>실시간 중고 경매 플랫폼 · 우수상</h3>
+            <p>2023.08 ~ 2023.09 · 팀 프로젝트<br>WebSocket으로 실시간 입찰을 처리하고, 동시 입찰에서도 데이터가 맞도록 구현했습니다.</p>
+            <div><span class="tech-pill">Spring Boot</span><span class="tech-pill">JPA</span><span class="tech-pill">MySQL</span><span class="tech-pill">AWS</span></div>
+          </div>
+          <div class="pro-card">
+            <h3>순천향대학교</h3>
+            <p>컴퓨터소프트웨어공학과 · 학사<br>2019.02 ~ 2023.02 졸업</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 연락처 -->
+    <section class="slide-container chapter" id="contact" aria-labelledby="contact-title">
+      <div class="content-area">
+        <p class="num-label">CONTACT</p>
+        <h2 id="contact-title">함께 이야기해요</h2>
+        <ul class="contact-list">
+          <li><span class="label">Email</span><a href="mailto:jeonniu0@gmail.com">jeonniu0@gmail.com</a></li>
+          <li><span class="label">GitHub</span><a href="https://github.com/Jeonni">github.com/Jeonni</a></li>
+          <li><span class="label">Blog</span><a href="https://jeonni.tistory.com">jeonni.tistory.com</a></li>
+        </ul>
+      </div>
+    </section>
+
   </main>
-
-  <footer id="contact">
-    <div class="in">
-      <h2>연락처</h2>
-      <ul>
-        <li>이메일: <a href="mailto:jeonniu0@gmail.com">jeonniu0@gmail.com</a></li>
-        <li>GitHub: <a href="https://github.com/Jeonni">github.com/Jeonni</a></li>
-        <li>블로그: <a href="https://jeonni.tistory.com">jeonni.tistory.com</a></li>
-      </ul>
-    </div>
-  </footer>
 </body>
 </html>
