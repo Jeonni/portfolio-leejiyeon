@@ -13,3 +13,8 @@
 ## 작성 규칙
 - 근거 없는 수치는 `[확인 필요]`로 표시
 - 전화번호 등 개인정보는 넣지 않음
+
+
+
+
+참고: https://portfolio-kimtaehun.netlify.app/
