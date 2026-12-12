@@ -245,7 +245,21 @@
       </div>
     </section>
 
-    <!-- 챕터 2: S3 -->
+    <section class="slide-container" id="php-after" aria-labelledby="php-after-title">
+    <div class="slide-header"><h2 class="slide-title" id="php-after-title">서버 전환 후 이슈 대응</h2><span class="slide-category">Troubleshooting</span></div>
+    <div class="content-area">
+    <div class="impact-grid">
+    <div class="impact-card"><span class="date">2026.10</span><h3>개발 서버 관리자 접속 불가</h3><p>Grafana(Loki) 로그에서 Secrets Manager 값을 읽지 못하는 권한 오류를 확인했습니다. 서버 IAM Role에 읽기 권한(GetSecretValue)이 없는 것이 원인이어서, 클라우드팀에 권한 추가를 요청해 해결했습니다.</p><pre><code>AWS Secrets Manager 권한 없음:
+    IAM 역할에 secretsmanager:GetSecretValue 권한이 필요합니다.</code></pre></div>
+    <div class="impact-card"><span class="date">2026.10</span><h3>이미지 업로드 간헐적 500 오류</h3><p>Apache 로그의 타임아웃과 PHP 로그의 빈 경로 오류를 함께 보고, 업로드를 받는 도중 요청이 끊긴 것으로 원인을 좁혔습니다. 클라우드팀에 타임아웃 설정과 8.5 업그레이드 전후 설정 차이 확인을 요청해 해결했습니다.</p><pre><code>(70007) The timeout specified has expired
+    (reading input brigade)
+    PHP Fatal error: Uncaught ValueError:
+    Path must not be empty</code></pre></div>
+    </div>
+    <p class="flow-note">서버 설정은 클라우드팀과, 코드는 제가 맡아 로그로 원인을 나눠 찾았습니다.</p>
+    </div>
+    </section>
+<!-- 챕터 2: S3 -->
     <section class="slide-container chapter" id="s3" aria-labelledby="ch2-title">
       <div class="content-area">
         <p class="num-label">CHAPTER 02</p>
