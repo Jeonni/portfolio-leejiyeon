@@ -87,6 +87,7 @@
             <h3>언어 &amp; 프레임워크</h3>
             <ul>
               <li>PHP (7.2 → 8.5.13 대응 코드 안정화)</li>
+              <li>Laravel (Kernel 스케줄러 예약 배치)</li>
               <li>Java</li>
               <li>Spring Boot, JPA (팀 프로젝트 우수상)</li>
             </ul>
@@ -120,12 +121,12 @@
       <div class="slide-header"><h2 class="slide-title" id="career-title">경력: 해커스교육그룹 · 백엔드 엔지니어 (2024.01 ~ 현재)</h2><span class="slide-category">Career</span></div>
       <div class="content-area">
         <div class="impact-grid">
-          <div class="impact-card"><span class="date">2026.10</span><h3>PHP 7.2 → 8.5.13 대응 코드 안정화</h3><p>자동 변환 도구와 전수조사 스캐너로 326개 파일의 비호환 코드를 정리했습니다. 두 번째 서비스는 커밋 14개, 파일 961개를 수정했습니다. <a href="#php-upgrade"><u>자세히 보기</u></a></p></div>
-          <div class="impact-card"><span class="date">2026.05 ~ 2026.07</span><h3>파일 업로드를 AWS S3로 전환</h3><p>서버 직접 업로드(FTP)를 S3 저장소로 옮겼습니다. <a href="#s3"><u>자세히 보기</u></a></p></div>
-          <div class="impact-card"><span class="date">2026.01 ~ 2026.02</span><h3>선생님 질문 서비스 리뉴얼</h3><p>조회 기준을 통일하고 모바일 서비스를 새로 만들었습니다.</p></div>
-          <div class="impact-card"><span class="date">2025.11 ~ 2026.02</span><h3>신규 서비스 편입, 상품 관리 통합</h3><p>관리자 메뉴, 공통 REST API, 데이터 이전, 쿼리·인덱스 개선을 맡았습니다.</p></div>
-          <div class="impact-card"><span class="date">2025.11</span><h3>포인트 보안 강화</h3><p>ISMS 심사를 준비하며 발견한 오류를 개선했습니다.</p></div>
-          <div class="impact-card"><span class="date">2025.06 ~ 2025.07</span><h3>판매가 예약 자동화</h3><p>담당자가 직접 가격을 바꾸던 작업을 Cron 예약으로 없앴습니다.</p></div>
+<div class="impact-card career-card"><span class="date">2026.10</span><h3>PHP 7.2 → 8.5.13 대응 코드 안정화</h3><p>PHP 8의 엄격해진 타입·오류 규칙에 맞춰, 7.2와 같은 동작이 유지되도록 코드를 고쳤습니다. 두 번째 서비스는 커밋 14개, 파일 961개를 수정했습니다.</p><div class="pills"><span class="tech-pill">PHP 8.5.13</span><span class="tech-pill">토크나이저</span><span class="tech-pill">전수조사 스캐너</span></div><a class="more" href="#php-upgrade">자세히 보기 →</a></div>
+<div class="impact-card career-card"><span class="date">2026.05 ~ 2026.07</span><h3>파일 업로드를 AWS S3로 전환</h3><p>용도별 S3 버킷과 IAM Role로 접근 키를 코드에서 없애고, 기존 저장 패턴과 CDN을 유지해 코드 변경을 줄였습니다.</p><div class="pills"><span class="tech-pill">AWS S3</span><span class="tech-pill">IAM Role</span><span class="tech-pill">CDN</span></div><a class="more" href="#s3">자세히 보기 →</a></div>
+<div class="impact-card career-card"><span class="date">2026.01 ~ 2026.02</span><h3>선생님 질문 서비스 리뉴얼</h3><p>진입 경로마다 달랐던 조회 기준을 통일해 데이터 불일치를 없애고, PC 전용이던 서비스를 모바일로 새로 개발했습니다.</p><div class="pills"><span class="tech-pill">조회 기준 통일</span><span class="tech-pill">파일 검증</span><span class="tech-pill">모바일 개발</span></div><a class="more" href="#short-cases">자세히 보기 →</a></div>
+<div class="impact-card career-card"><span class="date">2025.11 ~ 2026.02</span><h3>신규 서비스 편입, 상품 관리 통합</h3><p>따로 운영하던 서비스를 기존 플랫폼에 편입하며 관리자 메뉴, 공통 REST API, 데이터 이전을 맡았고, 쿼리 분석과 인덱스 개선으로 로딩을 빠르게 했습니다.</p><div class="pills"><span class="tech-pill">REST API</span><span class="tech-pill">API Gateway</span><span class="tech-pill">MySQL 인덱스</span></div><a class="more" href="#short-cases">자세히 보기 →</a></div>
+<div class="impact-card career-card"><span class="date">2025.11</span><h3>포인트 보안 강화</h3><p>ISMS 심사 대비로 클라이언트에 의존하던 검증을 서버 측 검증으로 바꾸고, 트랜잭션 처리와 로그 기반 이상 탐지를 만들었습니다.</p><div class="pills"><span class="tech-pill">서버 측 검증</span><span class="tech-pill">트랜잭션</span><span class="tech-pill">이상 탐지</span></div><a class="more" href="#short-cases">자세히 보기 →</a></div>
+<div class="impact-card career-card"><span class="date">2025.06 ~ 2025.07</span><h3>판매가 예약 자동화</h3><p>Laravel Kernel 스케줄러와 Cron으로, 담당자가 직접 바꾸던 판매가를 정해진 시각에 자동 반영하게 했습니다. 배포 전에 기존 프로모션 정책과의 충돌을 분석했습니다.</p><div class="pills"><span class="tech-pill">Laravel 스케줄러</span><span class="tech-pill">Cron</span><span class="tech-pill">정책 충돌 분석</span></div><a class="more" href="#short-cases">자세히 보기 →</a></div>
         </div>
       </div>
     </section>

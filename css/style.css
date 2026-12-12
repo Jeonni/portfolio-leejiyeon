@@ -115,6 +115,10 @@ a:focus-visible { outline: 3px solid var(--accent-orange); outline-offset: 3px; 
 .impact-card h3 { font-size: 21px; margin-bottom: 12px; line-height: 1.4; }
 .impact-card p, .impact-card li { font-size: 17px; color: var(--text-system-silver); line-height: 1.7; }
 .impact-card .date { display: block; font-size: 15px; font-weight: 700; color: var(--accent-ios-blue); margin-bottom: 6px; font-family: "JetBrains Mono", monospace; }
+.career-card { display: flex; flex-direction: column; }
+.career-card .pills { margin-top: 14px; }
+.career-card .more { margin-top: auto; padding-top: 6px; color: var(--accent-ios-blue); font-weight: 700; font-size: 16px; }
+.career-card .more:hover { text-decoration: underline; }
 
 .wwdc-grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; width: 100%; }
 .pro-card { background: var(--bg-dark-gray); border: 1px solid var(--apple-border); border-radius: 16px; padding: 30px; }
