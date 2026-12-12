@@ -37,7 +37,7 @@
             <p class="eyebrow">BACKEND ENGINEER PORTFOLIO</p>
             <h1 class="name" id="about-title">이지연</h1>
             <p class="tagline">"기획하는 개발자"<br>사용자 관점에서 설계하고,<br>수백만 사용자의 서비스를 안정적으로 운영합니다.</p>
-            <p class="intro">PHP·MySQL·AWS(EC2·RDS·S3) 기반의 운영 서비스에서 PHP 7.2 → 8.5 서버 업그레이드와 S3 업로드 전환을 담당했습니다. 기획자와 소통하며 영향 범위를 좁히고, 사용자가 느끼는 문제부터 안전하게 해결합니다.</p>
+            <p class="intro">PHP·MySQL·AWS(EC2·RDS·S3) 기반의 운영 서비스에서 PHP 7.2.34 → 8.5.13 서버 업그레이드와 S3 업로드 전환을 담당했습니다. 기획자와 소통하며 영향 범위를 좁히고, 사용자가 느끼는 문제부터 안전하게 해결합니다.</p>
           </div>
           <div class="profile-box">
             <div class="photo-frame">
@@ -59,14 +59,20 @@
       <div class="content-area">
         <div class="stack-gap">
           <div class="metric-grid">
-            <div class="hero-metric-box"><div class="num">Zero</div><div class="label">무중단 전환</div><div class="desc">서비스를 세우지 않고 PHP 버전과 웹서버, 파일 저장소를 바꿨습니다.</div></div>
-            <div class="hero-metric-box"><div class="num">Tool</div><div class="label">자동화 도구</div><div class="desc">토크나이저 기반 변환 도구와 전수조사 스캐너를 직접 만들었습니다.</div></div>
-            <div class="hero-metric-box"><div class="num">Safe</div><div class="label">보안 개선</div><div class="desc">모의해킹 지적 항목을 서버 검증으로 바꿔 재점검을 통과했습니다.</div></div>
-            <div class="hero-metric-box"><div class="num">Auto</div><div class="label">운영 자동화</div><div class="desc">수작업 가격 변경을 Cron 예약으로 없앴습니다.</div></div>
+            <div class="hero-metric-box"><div class="num">Zero</div><div class="label">무중단 전환</div><div class="desc">서비스 중단 없이 PHP 버전·웹서버·파일 저장소를 도메인별로 단계적 전환하여 안정적인 마이그레이션을 완수했습니다.</div></div>
+            <div class="hero-metric-box"><div class="num">Tool</div><div class="label">변환 도구</div><div class="desc">PHP 8.5.13 업그레이드 시 발생하는 호환성 이슈를 분석해 스캐너와 자동 변환 도구를 직접 개발, 326개 파일을 일괄 마이그레이션했습니다.</div></div>
+            <div class="hero-metric-box"><div class="num">Safe</div><div class="label">보안 개선</div><div class="desc">ISMS 심사 과정에서 도출된 취약점을 해결하기 위해, 클라이언트에 의존하던 검증 방식에 서버 측 유효성 검증 로직을 추가하여 보안성을 강화했습니다.</div></div>
+            <div class="hero-metric-box"><div class="num">Auto</div><div class="label">예약 자동화</div><div class="desc">Laravel Kernel 스케줄러와 Cron을 연동한 판매가 자동 예약 시스템을 구축하여 수동 운영 공수를 절감하고 휴먼 에러를 원천 차단했습니다.</div></div>
           </div>
           <div class="impact-grid">
-            <div class="impact-card"><h3>안정성 중심 구현</h3><p>기능을 새로 붙이기 전에, 기존 사용자의 흐름이 깨지지 않도록 영향 범위를 먼저 좁히고 되돌릴 길을 만들어 둡니다.</p></div>
-            <div class="impact-card"><h3>기획·운영과의 조율</h3><p>정책이 부딪히는 부분은 기획팀과 협의해 기준을 정하고, 배포 전에 기존 정책과 충돌하는지 분석합니다.</p></div>
+            <div class="impact-card">
+              <h3>안정성 중심의 설계</h3>
+              <p>기능 추가 시 사이드 이펙트를 최소화하기 위해 영향 범위를 격리하고,<br>장애 상황에 즉각 대응할 수 있는 롤백 전략을 함께 설계합니다.</p>
+            </div>
+            <div class="impact-card">
+              <h3>유관부서와의 주도적 조율</h3>
+              <p>구현 전 기존 비즈니스 로직과의 정책 충돌을 선제적으로 파악하며,<br>기획·운영팀과 협의해 예외 케이스까지 아우르는 기준을 정립합니다.</p>
+            </div>
           </div>
         </div>
       </div>
@@ -119,7 +125,7 @@
           <div class="impact-card"><span class="date">2026.05 ~ 2026.07</span><h3>파일 업로드를 AWS S3로 전환</h3><p>서버 직접 업로드(FTP)를 S3 저장소로 옮겼습니다. <a href="#s3"><u>자세히 보기</u></a></p></div>
           <div class="impact-card"><span class="date">2026.01 ~ 2026.02</span><h3>선생님 질문 서비스 리뉴얼</h3><p>조회 기준을 통일하고 모바일 서비스를 새로 만들었습니다.</p></div>
           <div class="impact-card"><span class="date">2025.11 ~ 2026.02</span><h3>신규 서비스 편입, 상품 관리 통합</h3><p>관리자 메뉴, 공통 REST API, 데이터 이전, 쿼리·인덱스 개선을 맡았습니다.</p></div>
-          <div class="impact-card"><span class="date">2025.11</span><h3>포인트 보안 취약점 개선</h3><p>모의해킹 지적 항목을 조치하고 재점검을 통과했습니다.</p></div>
+          <div class="impact-card"><span class="date">2025.11</span><h3>포인트 보안 취약점 개선</h3><p>ISMS 심사를 준비하며 발견한 오류를 개선했습니다.</p></div>
           <div class="impact-card"><span class="date">2025.06 ~ 2025.07</span><h3>판매가 예약 자동화</h3><p>담당자가 직접 가격을 바꾸던 작업을 Cron 예약으로 없앴습니다.</p></div>
         </div>
       </div>
@@ -283,7 +289,7 @@
       <div class="slide-header"><h2 class="slide-title" id="short-title">4가지 개선 사례</h2><span class="slide-category">Cases</span></div>
       <div class="content-area">
         <div class="impact-grid">
-          <div class="impact-card"><span class="date">2025.11</span><h3>포인트 보안 취약점 개선</h3><p>모의해킹에서 지적받았습니다. 클라이언트 검증에 기대던 구조를 서버 검증으로 바꾸고, 트랜잭션 처리와 로그 기반 이상 탐지를 만들었습니다. 재점검을 통과했습니다.</p></div>
+          <div class="impact-card"><span class="date">2025.11</span><h3>포인트 보안 취약점 개선</h3><p>ISMS 심사를 준비하며 발견한 오류를 개선했습니다. 클라이언트 검증에 기대던 구조를 서버 검증으로 바꾸고, 트랜잭션 처리와 로그 기반 이상 탐지를 만들었습니다.</p></div>
           <div class="impact-card"><span class="date">2025.06 ~ 2025.07</span><h3>판매가 예약 자동화</h3><p>담당자가 정해진 시각에 직접 가격을 바꿨습니다. Cron 예약으로 자동 반영하게 만들었습니다. 배포 전에 기존 프로모션 정책과 충돌하는지 분석했습니다.</p></div>
           <div class="impact-card"><span class="date">2025.11 ~ 2026.02</span><h3>신규 서비스 편입과 상품 관리 통합</h3><p>따로 운영하던 서비스를 기존 플랫폼에 합쳤습니다. 정책이 부딪히는 부분은 기획팀과 협의해 기준을 정했습니다. 공통 로직은 REST API로 만들어 API Gateway에 배포했고, 쿼리 분석과 인덱스 개선으로 주요 페이지 로딩을 빠르게 했습니다.</p></div>
           <div class="impact-card"><span class="date">2026.01 ~ 2026.02</span><h3>선생님 질문 서비스 리뉴얼</h3><p>진입 경로마다 다르던 조회 기준을 하나로 통일했습니다. 파일 검증을 등록 시점으로 앞당겨 잘못된 파일 저장을 막았습니다. PC 전용이던 서비스를 모바일로 새로 만들었습니다.</p></div>
