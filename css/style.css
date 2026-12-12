@@ -232,3 +232,38 @@ pre code { font-family: "JetBrains Mono", monospace; font-size: 15px; color: var
   .topnav, .skip { display: none; }
   .slide-container { box-shadow: none; margin: 0; break-after: page; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 }
+
+/* 다이어그램 */
+.diagram { margin-top: 28px; }
+.diagram figcaption { color: var(--text-system-silver); font-size: 17px; font-weight: 700; margin-bottom: 14px; }
+.dg-row { display: flex; gap: 32px; list-style: none; padding: 0; margin: 0; }
+.dg-node { flex: 1 1 0; min-width: 0; position: relative; background: var(--bg-dark-gray); border: 1px solid var(--apple-border); border-radius: 14px; padding: 16px 18px; }
+.dg-node:not(:last-child)::after { content: "\2192"; position: absolute; right: -26px; top: 50%; transform: translateY(-50%); color: var(--accent-ios-blue); font-size: 22px; font-weight: 700; line-height: 1; }
+.dg-title { display: block; font-size: 18px; font-weight: 700; color: var(--text-pure-white); margin-bottom: 6px; }
+.dg-sub { display: block; font-size: 16px; color: var(--text-system-silver); line-height: 1.6; }
+.dg-node.bad { border-color: var(--accent-red); }
+.dg-node.bad .dg-title { color: var(--accent-red); }
+.dg-node.cloud { border-color: var(--accent-ios-blue); }
+.dg-node.cloud .dg-title { color: var(--accent-ios-blue); }
+.dg-node.me { border-color: var(--accent-orange); }
+.dg-node.me .dg-title { color: var(--accent-orange); }
+.dg-node.ok { border-color: var(--accent-apple-green); }
+.dg-node.ok .dg-title { color: var(--accent-apple-green); }
+.dg-label { margin: 18px 0 10px; color: var(--text-muted-gray); font-size: 16px; font-weight: 700; }
+.dg-lanes { display: grid; grid-template-columns: 1fr auto 1fr; gap: 16px; align-items: stretch; }
+.dg-lane { background: var(--bg-dark-gray); border: 1px solid var(--apple-border); border-radius: 14px; padding: 18px 22px; }
+.dg-lane.cloud { border-color: var(--accent-ios-blue); }
+.dg-lane.me { border-color: var(--accent-orange); }
+.dg-lane h3 { font-size: 20px; margin-bottom: 10px; }
+.dg-lane.cloud h3 { color: var(--accent-ios-blue); }
+.dg-lane.me h3 { color: var(--accent-orange); }
+.dg-lane li { font-size: 16px; color: var(--text-system-silver); line-height: 1.7; }
+.dg-lane li::before { content: "• "; color: var(--text-muted-gray); }
+.dg-link { align-self: center; font-size: 28px; color: var(--text-muted-gray); }
+@media (max-width: 900px) {
+  .dg-row { flex-direction: column; gap: 30px; }
+  .dg-node:not(:last-child)::after { content: "\2193"; right: auto; left: 50%; top: auto; bottom: -26px; transform: translateX(-50%); }
+  .dg-lanes { grid-template-columns: 1fr; }
+  .dg-link { justify-self: center; transform: rotate(90deg); }
+}
+.impact-card pre { white-space: pre-wrap; overflow-wrap: anywhere; margin-top: 14px; }

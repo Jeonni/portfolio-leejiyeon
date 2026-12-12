@@ -177,7 +177,7 @@
 </section>
 
     <section class="slide-container" id="php-flow" aria-labelledby="php-flow-title">
-      <div class="slide-header"><h2 class="slide-title" id="php-flow-title">전체 흐름: 찾고, 고치고, 다시 확인합니다</h2><span class="slide-category">Flow</span></div>
+      <div class="slide-header"><h2 class="slide-title" id="php-flow-title">전체 흐름과 역할 분담</h2><span class="slide-category">Flow</span></div>
       <div class="content-area">
         <ol class="flow" aria-label="PHP 업그레이드 전체 흐름">
           <li><h3>전수조사</h3><p>비호환 코드를 모두 찾습니다.</p></li>
@@ -187,6 +187,14 @@
           
           
         </ol>
+<figure class="diagram">
+<figcaption>누가 무엇을 맡았나</figcaption>
+<div class="dg-lanes">
+<div class="dg-lane cloud"><h3>클라우드팀</h3><ul><li>서버 환경 전환 (Apache + mod_php → Nginx + PHP-FPM)</li><li>타임아웃과 업로드 한도 조정</li><li>IAM 권한 부여</li></ul></div>
+<div class="dg-link" aria-hidden="true">⇄</div>
+<div class="dg-lane me"><h3>이지연</h3><ul><li>비호환 코드를 찾는 스캐너와 자동 변환 도구 개발</li><li>PHP 8.5에서도 7.2와 같게 동작하도록 코드 수정</li><li>로그로 원인을 찾아 클라우드팀에 요청</li></ul></div>
+</div>
+</figure>
       </div>
     </section>
 
@@ -212,12 +220,23 @@
     <div class="impact-grid">
     <div class="impact-card"><span class="date">2026.10</span><h3>개발 서버 관리자 접속 불가</h3><p>Grafana(Loki) 로그에서 Secrets Manager 값을 읽지 못하는 권한 오류를 확인했습니다. 서버 IAM Role에 읽기 권한(GetSecretValue)이 없는 것이 원인이어서, 해당 시크릿의 읽기 권한만 클라우드팀에 요청했고 부여되어 해결했습니다.</p><pre><code>AWS Secrets Manager 권한 없음:
     IAM 역할에 secretsmanager:GetSecretValue 권한이 필요합니다.</code></pre></div>
-    <div class="impact-card"><span class="date">2026.10</span><h3>이미지 업로드 간헐적 500 오류 (업로드 용량 초과)</h3><p>Grafana(Loki)에서 Apache 로그의 타임아웃과 PHP 로그의 빈 경로 오류를 함께 보고, 서버 한도를 넘은 업로드 요청이 끊기면서 데이터가 비어 도착한 것으로 원인을 좁혔습니다. 코드에서는 전송 전에 용량을 검사해 막았고, 8.5 전후 서버 설정 차이를 클라우드팀에 문의해 타임아웃 120초, 업로드 최대 용량 8MB → 1000MB로 조정받았습니다. 이후 업로드가 정상 제출되는 것을 확인했습니다.</p><pre><code>(70007) The timeout specified has expired
-    (reading input brigade)
-    PHP Fatal error: Uncaught ValueError:
-    Path must not be empty</code></pre></div>
+    <div class="impact-card"><span class="date">2026.10</span><h3>이미지 업로드 간헐적 500 오류 (업로드 용량 초과)</h3><p>Grafana(Loki)에서 Apache와 PHP 로그를 함께 보고 원인을 좁혔습니다. 코드에서는 전송 전에 용량을 검사해 막았고, 8.5 전후 서버 설정 차이를 클라우드팀에 문의해 조정받았습니다. 이후 정상 제출을 확인했습니다.</p></div>
     </div>
-    <p class="flow-note">서버 설정은 클라우드팀과, 코드는 제가 맡아 로그로 원인을 나눠 찾았습니다.</p>
+    <figure class="diagram">
+<figcaption>업로드 500 오류: 로그로 좁힌 원인과 조정</figcaption>
+<ol class="dg-row">
+<li class="dg-node"><span class="dg-title">사용자</span><span class="dg-sub">이벤트 페이지에서 파일 업로드</span></li>
+<li class="dg-node bad"><span class="dg-title">Apache</span><span class="dg-sub">시간 초과 (reading input brigade)</span></li>
+<li class="dg-node bad"><span class="dg-title">PHP</span><span class="dg-sub">요청 데이터가 비어 ValueError (Path must not be empty)</span></li>
+<li class="dg-node bad"><span class="dg-title">500 오류</span><span class="dg-sub">간헐적으로 발생</span></li>
+</ol>
+<p class="dg-label">조정 후</p>
+<ol class="dg-row dg-fix">
+<li class="dg-node cloud"><span class="dg-title">서버 조정 (클라우드팀)</span><span class="dg-sub">타임아웃 120초, 업로드 최대 8MB → 1000MB</span></li>
+<li class="dg-node me"><span class="dg-title">코드 (이지연)</span><span class="dg-sub">전송 전에 용량 검사</span></li>
+<li class="dg-node ok"><span class="dg-title">정상 제출</span><span class="dg-sub">확인 완료</span></li>
+</ol>
+</figure>
     </div>
     </section>
 <!-- 챕터 2: S3 -->
